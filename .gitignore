@@ -1,0 +1,5 @@
+
+backend/src/main/resources/secret.properties
+frontend/node_modules/
+frontend/dist/
+backend/target/
